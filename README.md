@@ -4,7 +4,7 @@
 
 The owner of an assistant needs to know each week whether people use it, whether it answers them and what it costs,
 without exposing who asked what. This small Streamlit dashboard reads the assistant's two logs and shows exactly that.
-It uses the same definitions as the assistant's own usage report. All data here is synthetic.
+It uses the same definitions as the assistant's own usage report. All data here is synthetic: the numbers in the picture are not real usage, and the assistant itself is still in testing.
 
 ![The dashboard on synthetic logs: weekly users, questions, answer quality and model cost](docs/img/dashboard.png)
 
